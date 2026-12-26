@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 304｜Constructivist Totem: keeps the photo and distils its subject's spirit into one experimental abstract totem rather than a picture of it — a few circles, rectangles and irregular colour blocks set against free gestural lines and diagrammatic traces, organic forms meeting geometric order, with deliberate overlaps, offsets and cut-off parts that look accidental but are controlled. Soft neutral ground with one or two strong accents such as deep blue, vermilion, ink green, warm orange or soft pink, a single central symbol and wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-304 or asks for a neo-constructivist, experimental or poetic abstract identity symbol from a photo.",
-  "short_description": "构成图腾：把照片的气质压成一枚几何块面与手势细线对峙的实验抽象图腾",
+  "short_description": "色块绕弧线·极简构成·艺术馆徽标：把照片的气质压成一枚几何块面与手势细线对峙的实验抽象图腾",
   "zh-CN": {
-    "name": "构成图腾",
+    "name": "色块绕弧线·极简构成·艺术馆徽标",
+    "old_name": "构成图腾",
+    "open": "穿浴袍的人不画五官，玻璃杯也不留杯口。它们落到纸上只剩几块几何色块，外头绕着细弧线和游离圆点，自成一枚美术馆徽标。",
+    "points": [
+      {
+        "title": "白纸上用黑星标反光",
+        "text": "冰水玻璃杯那张，杯身拆成深色矩形和浅圆块，矩形左侧、圆块下的空白处点着一颗黑色四角星。浅纸底显不出白光，用黑星标出反光，这摞色块才不像实心砖，一眼还认得出是玻璃杯。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "重铁工作台浮在纸上",
+        "text": "黑白车间工作台那张，上头的台钳和压力机切得黑沉硬朗，两条桌腿往下却不封口，散成颗粒融进纸底。上面压得实、底下虚着收，沉甸甸的铁家伙看着像悬在纸面上，一点不笨重。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "想让几何块面摆脱冷硬图标感，得靠「手势性线条」帮忙：在色块外面绕上极细弧线、中轴线或轨道线，旁边再点一两颗游离圆点，整组图形的方向感一下就带出来了。",
+    "trick_prompt": "主体提炼为极简几何色块符号，硬边切割、内部带斑驳颗粒，穿插少量手势性细弧线与游离圆点，浅暖纸底，中性色配一处强调色。",
+    "when": "结构清楚的照片：老工具、透光玻璃杯、散落干花，或彩绘圆窗。",
     "tagline": "保留原照片，把主体的气质压成一枚有机与几何相互拉扯的抽象图腾。",
     "look": "照片保持原样，设计部分不直接画对象，而是用几块圆形、矩形和不规则色块，加上一两条自由的手势细线或类似图解的轨迹，暗示人、建筑、自然或某种情绪。块面之间允许遮挡、错位和切断，看似随手，其实比例很准。底色是柔和的中性色，只配一两种强调色，比如深蓝、朱红、墨绿、暖橙或柔粉。整张设计只有一个核心符号和大片留白，基本不靠文字。",
     "traits": ["新构成", "有机对几何", "手势细线", "安静奢侈", "单一图腾"],
