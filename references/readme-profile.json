@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 304｜Constructivist Totem: keeps the photo and distils its subject's spirit into one experimental abstract totem rather than a picture of it — a few circles, rectangles and irregular colour blocks set against free gestural lines and diagrammatic traces, organic forms meeting geometric order, with deliberate overlaps, offsets and cut-off parts that look accidental but are controlled. Soft neutral ground with one or two strong accents such as deep blue, vermilion, ink green, warm orange or soft pink, a single central symbol and wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-304 or asks for a neo-constructivist, experimental or poetic abstract identity symbol from a photo.",
+  "skill_description": "XXD Panel 304｜Blocks and Arcs · Minimalist Composition · Art Gallery Emblem: keeps the photo and distils its subject's spirit into one experimental abstract totem rather than a picture of it — a few circles, rectangles and irregular colour blocks set against free gestural lines and diagrammatic traces, organic forms meeting geometric order, with deliberate overlaps, offsets and cut-off parts that look accidental but are controlled. Soft neutral ground with one or two strong accents such as deep blue, vermilion, ink green, warm orange or soft pink, a single central symbol and wide whitespace. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-304 or asks for a neo-constructivist, experimental or poetic abstract identity symbol from a photo. Formerly Constructivist Totem.",
   "short_description": "色块绕弧线·极简构成·艺术馆徽标：把照片的气质压成一枚几何块面与手势细线对峙的实验抽象图腾",
   "zh-CN": {
     "name": "色块绕弧线·极简构成·艺术馆徽标",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Constructivist Totem",
+    "name": "Blocks and Arcs · Minimalist Composition · Art Gallery Emblem",
+    "old_name": "Constructivist Totem",
+    "open": "The person in a dressing gown has no facial features, and the glass has no drawn rim. On paper, they become just a few geometric blocks, with fine arcs and loose dots looping around them to form an art gallery emblem.",
+    "points": [
+      {
+        "title": "A black star marks the glint",
+        "text": "In the iced glass image, the glass is reduced to a few dark rectangles and pale rounded shapes. A black four-pointed star sits to the left of a rectangle, in the blank space below a pale rounded shape. Pale paper can't show a white glint, so the black star marks the reflection; that keeps the stack of shapes from looking like a solid brick, while still reading as a glass at a glance.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "A heavy workbench floats on paper",
+        "text": "In the black-and-white workshop image, the bench vice and press are cut into dark, solid shapes. The two legs below are left unfinished, breaking into speckles that fade into the paper. The top feels firm while the bottom dissolves, so the heavy iron equipment seems to hover above the page without looking clumsy.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "To keep geometric shapes from feeling like cold, hard icons, bring in “gestural linework”: loop very fine arcs around the shapes, or add a central axis or orbital lines, then place one or two loose dots nearby. That gives the whole group a clear sense of direction.",
+    "trick_prompt": "Reduce the subject to minimalist geometric colour-block symbols, with hard-edged cuts and mottled grain inside; weave in a few fine gestural arcs and loose dots; use a pale, warm paper background, neutral colours and one accent colour.",
+    "when": "Photos with clear structure: old tools, a translucent glass, scattered dried flowers, or a round stained-glass window.",
     "tagline": "Keeps your photo and presses the subject's mood into one abstract totem where organic and geometric pull at each other.",
     "look": "The photo stays as it is. The design does not depict the object; a few circles, rectangles and irregular colour blocks, plus one or two free gestural lines or diagram-like traces, hint at a person, a building, nature or a feeling. Shapes may overlap, shift and cut each other off, which looks casual but is precisely proportioned. A soft neutral ground carries only one or two accents such as deep blue, vermilion, ink green, warm orange or soft pink. The whole design is one central symbol in wide whitespace and leans very little on text.",
     "traits": ["Neo-constructivism", "Organic vs geometric", "Gestural lines", "Quiet luxury", "Single totem"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "構成主義トーテム",
-    "tagline": "写真はそのままに、主役の気配を有機と幾何が引き合う抽象トーテムに凝縮します。",
+    "name": "弧線をまとう色面・ミニマル構成・美術館ロゴ",
+    "old_name": "構成主義トーテム",
+    "open": "バスローブ姿の人には顔のパーツがなく、グラスにも縁が描かれていません。紙の上ではいくつかの幾何学的な色面だけになり、その周りに細い弧線や点が浮かんで、美術館のロゴのようにまとまっています。",
+    "points": [
+      {
+        "title": "白い紙に黒い星で反射を示す",
+        "text": "氷水の入ったグラスの絵では、グラスの形は濃い矩形と淡い円形に分けられ、矩形の左側、円形の下にある余白に、黒い4つ角の星が1つ置かれています。淡い紙の上では白い光が目立たないので、黒い星で反射を示しています。この星があることで、色面の重なりが塊のようにならず、ひと目でグラスだと分かります。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "重い鉄の作業台が紙に浮かぶ",
+        "text": "白黒の作業場にある作業台の絵では、台上の万力とプレス機が、黒く重たく、硬い形に切り分けられています。一方、2本の脚は下まで閉じず、粒になって紙の地へ溶け込んでいます。上はしっかり、下は粒状に散らして収めることで、ずっしりした鉄の道具が紙の上に浮かぶように見え、重たく感じません。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "幾何学的な面を冷たいアイコンのように見せないには、「手の動きを感じさせる線」を添えます。色面の外側にごく細い弧線や中心線、軌道線を回し、そのそばに点を1つか2つ置くと、図形全体に向きが生まれます。",
+    "trick_prompt": "主役をミニマルな幾何学的色面の記号に要約し、硬いエッジで切り分け、内側にまだらな粒子感を加える。手の動きを感じさせる細い弧線と浮遊する点を少し加え、淡く暖かい紙の地に、中性色と1か所のアクセントカラーを使う。",
+    "when": "構造がはっきりした写真に向いています。古い道具、光が透けるグラス、散らばったドライフラワー、ステンドグラスの丸窓などです。",
+    "tagline": "元の写真を残し、主役の雰囲気を、有機的な形と幾何学的な形が引き合う抽象的なトーテム1つに凝縮します。",
     "look": "写真はそのまま残し、デザイン側は対象を直接描きません。いくつかの円、長方形、不規則な色面に、一、二本の自由な手の線や図解のような軌跡を重ね、人物、建物、自然、あるいは感情をほのめかします。形どうしは重なり、ずれ、途中で切れてもよく、偶然に見えて比率は正確です。地は柔らかなニュートラルカラーで、深い青、朱、深緑、暖かいオレンジ、淡いピンクなどの強調色を一、二色だけ使います。デザイン全体は中心のシンボルひとつと大きな余白だけで、文字にはほとんど頼りません。",
-    "traits": ["ネオ構成主義", "有機と幾何", "ジェスチャーの線", "静かな上質さ", "ひとつのトーテム"],
+    "traits": ["ネオ・コンストラクティヴィズム", "有機と幾何のせめぎ合い", "ジェスチャーを感じる細線", "静かなラグジュアリー", "単一のトーテム"],
     "good": [
       "姿勢やリズムがはっきりした主役：ダンサー、傾いた木、続く階段、打ち寄せる波",
       "見た目より気分を伝えたい写真：ひとりの人、空っぽの部屋、夕暮れの屋根",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "구성 토템",
-    "tagline": "원래 사진은 그대로 두고, 주인공의 기운을 유기적인 것과 기하학이 서로 당기는 추상 토템으로 압축합니다.",
+    "name": "색면을 감싼 곡선 · 미니멀 구성 · 미술관 엠블럼",
+    "old_name": "구성 토템",
+    "open": "목욕가운을 입은 사람은 이목구비를 그리지 않고, 유리컵도 컵 입구를 남기지 않아요. 종이 위에는 기하학적인 색면 몇 조각만 남고, 바깥을 도는 가느다란 곡선과 떠 있는 점들이 하나의 미술관 엠블럼을 이뤄요.",
+    "points": [
+      {
+        "title": "백지 위 검은 별로 반사광 표시",
+        "text": "얼음물이 든 유리컵 그림은 컵 몸체를 짙은 직사각형과 옅은 원형 덩어리로 나눴어요. 직사각형 왼쪽과 원형 덩어리 아래의 빈 곳에는 검은 네 꼭짓점 별 하나가 찍혀 있어요. 옅은 종이 바탕에서는 흰빛이 잘 드러나지 않으니 검은 별로 반사광을 표시했어요. 그래서 색면이 속이 꽉 찬 벽돌처럼 보이지 않고, 유리컵이라는 것도 한눈에 알아볼 수 있어요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "종이 위에 떠 있는 무거운 철제 작업대",
+        "text": "흑백 작업장에 놓인 작업대 그림은 위쪽의 바이스와 프레스가 짙고 단단한 검은 형태로 잘려 있어요. 작업대 다리 두 개는 아래쪽을 막지 않은 채 종이 바탕 속으로 알갱이처럼 흩어져 녹아들어요. 위쪽은 단단하게 그리고 아래쪽은 흐릿하게 마무리해 무거운 철제 기계들이 종이 위에 떠 있는 듯 보이고, 전혀 둔중하지 않아요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "기하학적 색면이 차갑고 딱딱한 아이콘처럼 보이지 않게 하려면 '제스처 라인'을 더해 보세요. 색면 바깥에 아주 가는 곡선이나 중심축선 또는 궤도선을 둘러 그리고, 옆에 떠 있는 점 한두 개를 찍으면 전체 도형에 방향감이 살아나요.",
+    "trick_prompt": "주인공을 미니멀한 기하학적 색면 기호로 단순화, 단단한 가장자리로 잘라내고 내부에는 얼룩진 입자 질감, 제스처 라인과 떠 있는 점을 소량 교차 배치, 옅고 따뜻한 종이 바탕, 중성색에 강조색 한 곳.",
+    "when": "구조가 분명한 사진: 오래된 도구, 빛이 통과하는 유리컵, 흩어진 말린 꽃, 또는 둥근 스테인드글라스 창.",
+    "tagline": "원본 사진은 그대로 살리고, 주인공의 분위기를 유기적인 형태와 기하학적인 형태가 팽팽하게 맞서는 추상 토템 하나로 압축해요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 대상을 직접 그리지 않습니다. 원, 사각형, 불규칙한 색면 몇 개에 자유로운 손동작 선이나 도해 같은 궤적을 한두 줄 더해 사람, 건물, 자연, 혹은 감정을 암시합니다. 면들은 겹치고 어긋나고 잘려도 되며, 우연처럼 보이지만 비율은 정확합니다. 바탕은 부드러운 중성색이고, 짙은 파랑, 주홍, 먹빛 초록, 따뜻한 주황, 연분홍 같은 강조색은 한두 가지만 씁니다. 디자인 전체는 중심 심벌 하나와 넓은 여백뿐이며 글자에는 거의 기대지 않습니다.",
-    "traits": ["신구성주의", "유기 대 기하", "제스처 선", "조용한 고급감", "단일 토템"],
+    "traits": ["네오 구성주의", "유기와 기하학의 대비", "가느다란 제스처 라인", "절제된 고급스러움", "단일 토템"],
     "good": [
       "자세나 리듬이 뚜렷한 주인공: 무용수, 기울어진 나무, 이어진 계단, 부서지는 파도",
       "겉모습보다 분위기를 전하고 싶은 사진: 혼자 있는 사람, 빈 방, 해 질 녘 지붕",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "طوطم بنائي",
-    "tagline": "يحتفظ بصورتك ويكثّف روح عنصرها في طوطم مجرّد يتجاذب فيه العضوي والهندسي.",
+    "name": "كتل لونية تحيط بها أقواس · تكوين بسيط · شعار متحف فني",
+    "old_name": "طوطم بنائي",
+    "open": "الشخص الذي يرتدي رداء الحمّام بلا ملامح مرسومة، والكأس الزجاجية بلا حافة مرسومة. ولا يبقى على الورق منهما سوى بضع كتل هندسية، تحيط بها أقواس رفيعة ونقاط حرة، فتشكّل شعاراً لمتحف فني.",
+    "points": [
+      {
+        "title": "نجمة سوداء على الورق الأبيض",
+        "text": "في صورة كأس الماء المثلج، يتفكك جسم الكأس إلى مستطيل داكن ودائرة فاتحة، وتظهر نجمة سوداء رباعية الأطراف في الفراغ إلى يسار المستطيل وأسفل الدائرة. يصعب إظهار اللمعة البيضاء على الورق الفاتح، لذلك تشير إليها النجمة السوداء؛ وهكذا لا تبدو كتل الألوان كأنها طوب مصمت، وتظل الكأس معروفة من النظرة الأولى.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "منضدة العمل الحديدية الثقيلة تطفو على الورق",
+        "text": "في صورة منضدة العمل في الورشة بالأبيض والأسود، قُطعت الملزمة والمكبس فوقها بأشكال سوداء ثقيلة وحادة، أما ساقا المنضدة فتنتهيان إلى الأسفل بلا إغلاق، وتتلاشيان في الورق على هيئة حبيبات. الجزء العلوي صلب والسفلي يتبدد، فتبدو القطع الحديدية الثقيلة كأنها معلقة فوق سطح الورق، من دون أن تبدو ثقيلة بصرياً.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "لكي تتخلّص الكتل الهندسية من إحساس الأيقونة الباردة والجامدة، تحتاج إلى «خطوط إيمائية»: ارسم حول الكتل أقواساً رفيعة جداً، أو خطوطاً محورية أو مدارية، ثم أضف إلى جوارها نقطة أو نقطتين حرتين؛ عندها يكتسب التكوين كله إحساساً بالاتجاه.",
+    "trick_prompt": "اختزل العنصر الرئيسي إلى رمز من كتل هندسية بسيطة، بحدود حادة مقطوعة وملمس حبيبي مرقّط داخلها، تتخلله أقواس رفيعة إيمائية ونقاط حرة قليلة، على خلفية ورقية دافئة وفاتحة، بألوان محايدة مع لون واحد للتأكيد.",
+    "when": "صور ذات بنية واضحة: أدوات قديمة، كأس زجاجية يمر الضوء من خلالها، أزهار مجففة متناثرة، أو نافذة دائرية من الزجاج الملوّن.",
+    "tagline": "يحافظ على الصورة الأصلية ويكثّف طابع العنصر الرئيسي في طوطم تجريدي واحد، تتجاذب فيه الأشكال العضوية والهندسية.",
     "look": "تبقى الصورة كما هي، ولا يصوّر التصميم الشيء مباشرة؛ بل توحي بضع دوائر ومستطيلات وبقع لونية غير منتظمة، مع خط أو خطين حرّين بإيماءة اليد أو آثار تشبه الرسوم التوضيحية، بشخص أو مبنى أو طبيعة أو شعور. يمكن أن تتداخل الأشكال وتنزاح ويقطع بعضها بعضاً، فتبدو عفوية مع أن نِسبها دقيقة. الخلفية بلون محايد ناعم، ومعها لون أو لونان بارزان فقط مثل الأزرق الداكن أو القرمزي أو الأخضر الحبري أو البرتقالي الدافئ أو الوردي الناعم. التصميم كله رمز مركزي واحد في فراغ واسع، ولا يعتمد على النص إلا قليلاً.",
-    "traits": ["بنائية جديدة", "العضوي مقابل الهندسي", "خطوط إيمائية", "فخامة هادئة", "طوطم واحد"],
+    "traits": ["بنائية جديدة", "تجاذب عضوي وهندسي", "خطوط إيمائية", "ترف هادئ", "طوطم واحد"],
     "good": [
       "عناصر ذات وضعية أو إيقاع واضح: راقصة، شجرة مائلة، درج متتابع، موج يضرب الشاطئ",
       "صور تعبّر عن مزاج أكثر من الشكل: شخص وحيد، غرفة فارغة، أسطح عند الغروب",

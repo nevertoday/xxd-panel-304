@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 304"
   short_description: "色块绕弧线·极简构成·艺术馆徽标：把照片的气质压成一枚几何块面与手势细线对峙的实验抽象图腾"
-  default_prompt: "Use $xxd-panel-304 to turn my photo into Constructivist Totem artwork."
+  default_prompt: "Use $xxd-panel-304 to turn my photo into Blocks and Arcs artwork."

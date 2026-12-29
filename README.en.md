@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 304｜Constructivist Totem
+# XXD Panel 304｜Blocks and Arcs · Minimalist Composition · Art Gallery Emblem
 
 **Keeps your photo and presses the subject's mood into one abstract totem where organic and geometric pull at each other.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The person in a dressing gown has no facial features, and the glass has no drawn rim. On paper, they become just a few geometric blocks, with fine arcs and loose dots looping around them to form an art gallery emblem.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A black star marks the glint"><br><strong>A black star marks the glint</strong><br>In the iced glass image, the glass is reduced to a few dark rectangles and pale rounded shapes. A black four-pointed star sits to the left of a rectangle, in the blank space below a pale rounded shape. Pale paper can't show a white glint, so the black star marks the reflection; that keeps the stack of shapes from looking like a solid brick, while still reading as a glass at a glance.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A heavy workbench floats on paper"><br><strong>A heavy workbench floats on paper</strong><br>In the black-and-white workshop image, the bench vice and press are cut into dark, solid shapes. The two legs below are left unfinished, breaking into speckles that fade into the paper. The top feels firm while the bottom dissolves, so the heavy iron equipment seems to hover above the page without looking clumsy.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To keep geometric shapes from feeling like cold, hard icons, bring in “gestural linework”: loop very fine arcs around the shapes, or add a central axis or orbital lines, then place one or two loose dots nearby. That gives the whole group a clear sense of direction.
+
+Copy this line:
+
+> Reduce the subject to minimalist geometric colour-block symbols, with hard-edged cuts and mottled grain inside; weave in a few fine gestural arcs and loose dots; use a pale, warm paper background, neutral colours and one accent colour.
+
+**When to use it:** Photos with clear structure: old tools, a translucent glass, scattered dried flowers, or a round stained-glass window.
+
+**Formerly:** Constructivist Totem<br>**Keywords:** Neo-constructivism · Organic vs geometric · Gestural lines · Quiet luxury · Single totem
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 304 prompt.
 
-- **What it looks like:** The photo stays as it is. The design does not depict the object; a few circles, rectangles and irregular colour blocks, plus one or two free gestural lines or diagram-like traces, hint at a person, a building, nature or a feeling. Shapes may overlap, shift and cut each other off, which looks casual but is precisely proportioned. A soft neutral ground carries only one or two accents such as deep blue, vermilion, ink green, warm orange or soft pink. The whole design is one central symbol in wide whitespace and leans very little on text.
-- **Keywords:** Neo-constructivism · Organic vs geometric · Gestural lines · Quiet luxury · Single totem
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
